@@ -49,10 +49,10 @@ Program ayrıca kabin yoğunluğu, en yoğun saat, olası kabin arızası gibi m
 1. **Veritabanı:** SQL Server Management Studio'da `veritabani/Akilli_Kabin.sql` dosyasını çalıştır. `Akilli_Kabin` adında bir veritabanı zaten varsa betik ona dokunmadan durur.
 2. **Sunucu adı:** SQL Server'ın `.\SQLEXPRESS` değilse `masaustu/akillikabin/AnaForm.cs` içindeki `DbAyar.Baglanti` satırını değiştir.
 3. **MQTT:** EMQX Serverless gibi TLS (8883) destekleyen bir broker aç. Adres, kullanıcı adı ve şifreyi `Form1.cs` ile `Akilli_Kabin.ino` dosyalarındaki `***` yerlerine yaz. Konu öneki (`akillikabin/magaza01`) iki dosyada aynı olmalı. Koddaki kök sertifika EMQX Serverless içindir; başka bir broker'da değişmesi gerekebilir.
-4. **ESP8266:** Arduino IDE'ye ESP8266 kart paketini, `PubSubClient` ve `MFRC522v2` kütüphanelerini kur. Wi-Fi bilgilerini yaz (2.4 GHz) ve kodu yükle.
+4. **ESP8266:** Arduino IDE'ye ESP8266 kart paketini, `PubSubClient` (Nick O'Leary) ve `RFID_MFRC522v2` (OSSLibraries) kütüphanelerini kur. Wi-Fi bilgilerini yaz (2.4 GHz) ve kodu yükle.
 5. **Program:** `masaustu/akillikabin.sln` dosyasını Visual Studio'da aç, NuGet paketlerini geri yükle ve çalıştır. Bağlantı kutusuna `MQTT` ya da `COM3` gibi bir port yazıp **Bağlan**'a bas.
 
-Donanım olmadan da **KDS Analizi Yap** ve **Yönetici Paneli** örnek verilerle denenebilir.
+Windows, Visual Studio (.NET masaüstü geliştirme) ve SQL Server Express gerekir. Donanım olmadan da **KDS Analizi Yap** ve **Yönetici Paneli** örnek verilerle denenebilir. Bunun için yalnızca 1, 2 ve 5. adımlar yeterlidir, bağlantı kurmaya gerek yoktur.
 
 ## Bilinmesi gerekenler
 
