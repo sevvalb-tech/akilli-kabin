@@ -1,0 +1,1 @@
+﻿namespace akillikabin { partial class Form2 { } }
